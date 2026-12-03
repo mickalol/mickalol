@@ -16,7 +16,7 @@
 <br />
 <br />
 
-<img align="left" width="30px" style="padding-right:10px; padding-top:12px;"  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/canva/canva-original.svg" />
+<img align="left" width="30px" style="padding:12px 0 10px 0;"  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/canva/canva-original.svg" />
 <img align="left" width="30px" style="padding-right:10px;"  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg" />
 
           
