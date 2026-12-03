@@ -20,3 +20,6 @@
 - Helped on graphic redesign and development of management tools with database during an internship.
 - Developed a website with a colleague that works like LinkedIn but specialized for students to help them find internships, apprenticeships and accomodations in France
 - Made several management tools on Excel using VBA
+- Created and coded 3 Minecraft servers with minigames with command blocks from 1.8 to 1.12
+- Worked on many projects during school on several subjects such as : Big data, networking, Arduino, web development, software with .NET...
+- Worked on an e-commerce website for a friend from scratch using HTML, CSS (bootstrap), JS (JQuery), PHP, MySQL
