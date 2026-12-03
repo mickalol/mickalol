@@ -14,3 +14,9 @@
   <img width="30" height="30" alt="Canva" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/canva/canva-original.svg" />&nbsp;&nbsp;
   <img width="30" height="30" alt="Figma" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg" />
 </p>
+
+### ⚒️ Projects I've worked on
+
+- Helped on graphic redesign and development of management tools with database during an internship.
+- Developed a website with a colleague that works like LinkedIn but specialized for students to help them find internships, apprenticeships and accomodations in France
+- Made several management tools on Excel using VBA
